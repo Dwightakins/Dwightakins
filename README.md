@@ -1,31 +1,39 @@
 ![Dwight Akinyanju, Data Analyst and AI Automation Engineer](header.gif)
 
-I am a data analyst, AI automation engineer and instructor. I turn business data into clear insights, and build automations that take repeated work off people's hands.
+I am a **Data Analyst and AI Automation Engineer**. I help businesses understand their numbers, and I build automations that remove manual work from their operations.
 
-- 📊 Latest project: [Markry Retail, Profit and Loss Analysis](https://github.com/Dwightakins/markry-profit-and-loss-dashboard)
-- 🌱 I am going deeper into SQL, statistics and Power BI
-- 👨🏾‍🏫 I teach data analysis and AI automation to beginners
-- 💬 Ask me about Excel dashboards, automation or teaching data
+### What I do
 
-### Projects
+- **Data analysis:** I find what drives profit, cost and sales, then recommend what to do about it.
+- **Dashboards and reporting:** I build interactive reports in Excel and Power BI that managers can use without help.
+- **AI automation:** I connect business tools and AI so that emails, reports and customer follow-up run on their own.
+- **Training:** I train people and teams in data analysis and AI automation.
+
+### Featured projects
 
 | Project | What it does | Built with |
 |---|---|---|
-| [Markry Retail](https://github.com/Dwightakins/markry-profit-and-loss-dashboard) | Finds where a retailer is losing profit, why, and what to fix | Excel, Power Query |
-| [PulseDesk](https://github.com/Dwightakins/Pulsedesk) | Reads the news, summarises it with AI and sends it to your inbox | Python, AI |
-| [God's Word](https://github.com/Dwightakins/gods-word) | A free Bible app with no adverts. [Open it](https://gods-word-xi.vercel.app/) | JavaScript |
+| **[Markry Retail: Profit and Loss Analysis](https://github.com/Dwightakins/markry-profit-and-loss-dashboard)** | Shows where a retailer loses profit across 10 countries, why, and what to fix | Excel, Power Query |
+| **[PulseDesk](https://github.com/Dwightakins/Pulsedesk)** | Collects the news, summarises it with AI and delivers it to your inbox | Python, AI |
+| **[God's Word](https://github.com/Dwightakins/gods-word)** | A free Bible app with no adverts. [Open the app](https://gods-word-xi.vercel.app/) | JavaScript |
 
-### Tools I use
+### Tools
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge)
-![Power BI](https://img.shields.io/badge/Power_BI-B8860B?style=for-the-badge)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=make&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-2B8A5F?style=for-the-badge&logo=supabase&logoColor=white)
+<p>
+<a href="https://www.microsoft.com/microsoft-365/excel"><img src="icons/excel.svg" alt="Microsoft Excel" title="Microsoft Excel" width="52" height="52"></a>&nbsp;
+<a href="https://www.microsoft.com/power-platform/products/power-bi"><img src="icons/power-bi.svg" alt="Power BI" title="Power BI" width="52" height="52"></a>&nbsp;
+<a href="https://www.mysql.com"><img src="icons/mysql.svg" alt="MySQL" title="MySQL" width="52" height="52"></a>&nbsp;
+<a href="https://www.postgresql.org"><img src="icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="52" height="52"></a>&nbsp;
+<a href="https://www.python.org"><img src="icons/python.svg" alt="Python" title="Python" width="52" height="52"></a>&nbsp;
+<a href="https://matplotlib.org"><img src="icons/matplotlib.svg" alt="Matplotlib" title="Matplotlib" width="52" height="52"></a>&nbsp;
+<a href="https://www.linux.org"><img src="icons/linux.svg" alt="Linux" title="Linux" width="52" height="52"></a>&nbsp;
+<a href="https://n8n.io"><img src="icons/n8n.svg" alt="n8n" title="n8n" width="52" height="52"></a>&nbsp;
+<a href="https://www.make.com"><img src="icons/make.svg" alt="Make" title="Make" width="52" height="52"></a>&nbsp;
+<a href="https://zapier.com"><img src="icons/zapier.svg" alt="Zapier" title="Zapier" width="52" height="52"></a>&nbsp;
+<a href="https://www.airtable.com"><img src="icons/airtable.svg" alt="Airtable" title="Airtable" width="52" height="52"></a>&nbsp;
+<a href="https://supabase.com"><img src="icons/supabase.svg" alt="Supabase" title="Supabase" width="52" height="52"></a>
+</p>
 
-### Talk to me
+### Contact
 
-📧 [akinyanjudwight@gmail.com](mailto:akinyanjudwight@gmail.com)  |  𝕏 [@dwight_akin](https://x.com/dwight_akin)
+For projects, roles or collaboration, email **[akinyanjudwight@gmail.com](mailto:akinyanjudwight@gmail.com)** or message me on [X](https://x.com/dwight_akin).
